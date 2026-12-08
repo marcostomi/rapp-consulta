@@ -1,0 +1,20 @@
+# Imagem do container (o CPQD informa o registro)
+image:
+  repository: UPDATE_THIS_REGISTRY/rapp-consulta
+  tag: 0.1.0
+  pullPolicy: IfNotPresent
+
+# Preenchidos automaticamente pelo rApp Manager
+appId: ""
+smeDiscoveryEndpoint: ""
+
+# Onde o rApp busca os dados (o CPQD informa)
+influxdb:
+  url: "http://influxdb2.nonrtric:8086"
+  org: "est"
+  bucket: "pm-logg-bucket"
+  token: ""
+
+# O que o rApp consulta e com que frequencia
+kpis: "RRC.ConnMean,RRC.ConnMax"
+intervalSeconds: 60

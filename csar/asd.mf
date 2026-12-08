@@ -1,0 +1,13 @@
+metadata:
+  application_name: rapp-consulta
+  application_provider: Tomitelco
+  release_date_time: 2026-12-07T00:00:00+00:00
+  entry_definition_type: asd
+
+Source: asd.mf
+Source: Artifacts/Deployment/HELM/rapp-consulta-0.1.0.tgz
+Source: Definitions/asd.yaml
+Source: Definitions/asd_types.yaml
+Source: TOSCA-Metadata/TOSCA.meta
+Source: Files/Acm/definition/compositions.json
+Source: Files/Acm/instances/consulta-instance.json

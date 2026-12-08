@@ -1,0 +1,6 @@
+apiVersion: v2
+name: rapp-consulta
+description: rApp de consulta - usuarios conectados por celula e PLMN
+type: application
+version: 0.1.0
+appVersion: "0.1.0"

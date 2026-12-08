@@ -1,0 +1,30 @@
+tosca_definitions_version: tosca_simple_yaml_1_2
+
+description: rApp de consulta - usuarios conectados por celula e PLMN
+
+imports:
+  - asd_types.yaml
+
+topology_template:
+  node_templates:
+    applicationServiceDescriptor:
+      type: tosca.nodes.asd
+      description: "rapp-consulta"
+      properties:
+        descriptor_id: 6f1a0a4a-3a7c-4007-af42-2e275c80616f
+        descriptor_invariant_id: 9a8be932-6d27-4238-aa90-7c9441132412
+        descriptor_version: 1.0
+        schema_version: 2.0
+        function_description: rApp de consulta (somente leitura)
+        provider: Tomitelco
+        application_name: rapp-consulta
+        application_version: 1.0
+      artifacts:
+        rappconsulta:
+          type: tosca.artifacts.asd.deploymentItem
+          file: "Artifacts/Deployment/HELM/rapp-consulta-0.1.0.tgz"
+          properties:
+            artifact_type: "helm_chart"
+            target_server: "chartmuseum"
+            target_server_uri: "UPDATE_THIS_CHART_MUSEUM_POST_CHARTS_URI"
+            item_id: 1
